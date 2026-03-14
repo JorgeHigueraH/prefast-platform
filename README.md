@@ -27,7 +27,7 @@ The platform is built on a modern, high-performance stack to ensure reliability 
 * **User Base:** Currently supporting a growing community of hundreds of active users with 99.9% uptime.
 
 ## Engineering Evolution
-Prefast represents the practical application of my engineering background. [cite_start]While my earlier academic projects (like MasterBills) utilized Symfony and JavaFX[cite: 13, 14], Prefast demonstrates my proficiency in the **JavaScript/TypeScript ecosystem** and my ability to maintain a live, user-facing product in a competitive market.
+Prefast represents the practical application of my engineering background. [cite_start]While my earlier academic projects (like MasterBills) utilized Symfony and JavaFX, Prefast demonstrates my proficiency in the **JavaScript/TypeScript ecosystem** and my ability to maintain a live, user-facing product in a competitive market.
 
 ---
 *For technical inquiries or architecture discussions, please refer to the contact information on my main GitHub profile.*
